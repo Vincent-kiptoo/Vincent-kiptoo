@@ -1,14 +1,12 @@
 # Vincent Kiptoo
 
-> "I understand how criminals think. I build intelligent systems that detect fraud."
-
 ## About
 
 Machine Learning Engineer in training based in Kenya.
 
 My background shapes how I approach technology: understanding behavior, identifying patterns, and building intelligent systems that solve real-world problems.
 
-I am focused on fraud detection, risk intelligence, and applied machine learning for African financial systems.
+I am focused on fraud detection, risk intelligence, and applied machine learning for African financial and Agricultural systems.
 
 ## Skills
 
@@ -21,11 +19,11 @@ I am focused on fraud detection, risk intelligence, and applied machine learning
 
 ## Currently Learning
 
-Building strong foundations in machine learning.
+Building strong foundations in software engineering machine learning.
 
 ## Vision
 
-To build intelligent systems that help organizations and institutions detect risks, understand behavior, and make better decisions.
+To build intelligent systems that help organizations and institutions detect risks, improve yields, farm productions understand behavior, and make better decisions.
 
 ## Contact
 
