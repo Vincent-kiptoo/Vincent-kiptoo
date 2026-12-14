@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Vincent%20Kiptoo&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20Engineering&descAlignY=60&descSize=20" alt="Vincent Kiptoo" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Vincent%20Kiptoo&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%7C%20Machine%20Learning%20%7C%20AI%20Engineering&descAlignY=60&descSize=18" alt="Vincent Kiptoo" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1800&color=2DD4BF&center=true&vCenter=true&width=760&lines=Building+at+the+intersection+of+software+and+intelligence;From+data+and+algorithms+to+working+applications;Curiosity+drives+me.+Engineering+grounds+me.;Always+learning.+Always+building." alt="Introduction"/>
 
@@ -128,7 +128,7 @@ Open to technical discussions, open-source collaboration, internships and opport
 
 **LinkedIn:** [vincentkiptoo](https://www.linkedin.com/in/vincentkiptoo)
 
-**Location:** Nairobi, Kenya
+**Location:** Nairobi, Kenya 
 
 <div align="center">
 
