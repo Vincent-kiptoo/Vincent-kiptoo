@@ -30,25 +30,9 @@
 
 > **I look at problems from different perspectives, question assumptions, follow the evidence, and build solutions.**
 
-I'm Vincent, a software engineering student from Kenya with an academic background in **Criminology and Penology** and a growing focus on artificial intelligence.
-
-My journey into technology started with data science. The more I explored it, the more curious I became about what happens beyond analysis and prediction: the algorithms, mathematical foundations, software systems and engineering that bring ideas to life.
-
-Today, I'm working towards becoming an engineer who can take an idea from initial conception to a working, intelligent application.
+A software engineering student from Kenya with an academic background in Criminology and a growing focus on artificial intelligence.
 
 I care about understanding the fundamentals, writing thoughtful code and building technology that solves meaningful problems.
-
-## A glimpse into my engineering journey
-
-<div align="center">
-
-| 0.984 | 8 | 1 |
-|:---:|:---:|:---:|
-| Model R² achieved in a crop-yield experiment | Regression approaches benchmarked | Deployed ML prediction application |
-
-</div>
-
-*These represent milestones from my practical learning journey, not production performance guarantees.*
 
 ---
 
@@ -58,75 +42,18 @@ I believe in understanding before implementing.
 
 I prefer building things from the ground up, making mistakes, investigating them and improving the solution rather than blindly following instructions.
 
-My approach:
-
-```text
-Problem
-   ↓
-Understanding & Research
-   ↓
-Design & Assumptions
-   ↓
-Implementation
-   ↓
-Testing & Evaluation
-   ↓
-Deployment
-   ↓
-Continuous Improvement
-```
-
-A few principles I try to follow:
-
-- **Fundamentals first:** Understand what's happening under the hood.
-- **Baseline before complexity:** Start simple and introduce complexity only when justified.
-- **Diagnose, don't just score:** Understand errors, assumptions and model behaviour.
-- **Reproducibility matters:** Write modular, testable and maintainable code.
-- **Build beyond notebooks:** Learn how to turn experiments into working applications.
-
-## What keeps me curious
-
 | Area | What interests me |
 |---|---|
 | Artificial Intelligence | Building intelligent applications and exploring how machines learn and reason. |
 | Machine Learning | Understanding algorithms, mathematics and predictive systems. |
 | Software Engineering | Designing reliable, maintainable and useful applications. |
 | Data Engineering | Building dependable pipelines and systems for working with data. |
-| Technology & Entrepreneurship | Turning technical ideas into products that create real value. |
-
-I'm deliberately exploring different areas of AI engineering before narrowing down to a particular specialisation.
-
-## Beyond the code
-
-My background in criminology taught me to question assumptions, examine human behaviour and approach complex problems from different perspectives.
-
-I believe some of the most interesting technological opportunities exist where different disciplines meet.
-
-I'm particularly interested in how AI and software can address practical challenges in emerging markets, including Africa.
-
-## Currently focused on
-
-- Strengthening my software engineering foundations at Zetech University.
-- Rebuilding my understanding of machine learning through mathematical and practical implementation.
-- Exploring modern AI systems and intelligent applications.
-- Improving my software development, testing and deployment practices.
-- Learning how to build technology products that are useful beyond the development environment.
-
-## Education
-
-- **Zetech University** — Bsc in Software Engineering *(In Progress)*.
-- **Maasai Mara University** — BA Criminology and Penology *(Second Class Upper Division)*.
-- **ALX Africa** — Data Science Programme and Data Analytics training.
 
 ## Let's connect
-
-I'm always interested in connecting with curious minds, developers, engineers and people building interesting things.
 
 Open to technical discussions, open-source collaboration, internships and opportunities to learn alongside people who enjoy solving difficult problems.
 
 **Email:** [vincentkiptoo2232@gmail.com](mailto:vincentkiptoo2232@gmail.com)
-
-**LinkedIn:** [vincentkiptoo](https://www.linkedin.com/in/vincentkiptoo)
 
 **Location:** Nairobi, Kenya 
 
